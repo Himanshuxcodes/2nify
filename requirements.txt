@@ -1,0 +1,19 @@
+
+Flask==3.0.3
+
+
+Pillow==10.4.0
+numpy==2.1.2
+opencv-python==4.10.0.84
+
+
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Hugging-Face Diffusers (Stable Diffusion)
+diffusers==0.30.3
+transformers==4.45.2
+accelerate==1.0.1
+safetensors==0.4.5
+huggingface-hub==0.25.2
